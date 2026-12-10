@@ -5,16 +5,6 @@
     "error": "HTTP Error 404: The requested content does not exist."
   },
   {
-    "id": "cse27",
-    "name": "UPSC Civil Services Prelims 2027",
-    "error": "<urlopen error timed out>"
-  },
-  {
-    "id": "ese27",
-    "name": "UPSC Engineering Services Prelims 2027",
-    "error": "<urlopen error [Errno 111] Connection refused>"
-  },
-  {
     "id": "afcat27",
     "name": "AFCAT 1 2027",
     "error": "<urlopen error timed out>"
